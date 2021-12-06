@@ -6,7 +6,7 @@
     "axios": "^0.18.0"
   },
   "scripts": {
-    "start:db": "json-server -w db.json",
-    "start:parcel": "parcel index.html"
+    "start:db": "node init && json-server -w db.json",
+    "start:parcel": "node init && parcel index.html"
   }
 }
